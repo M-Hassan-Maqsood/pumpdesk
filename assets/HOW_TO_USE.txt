@@ -1,0 +1,86 @@
+PumpDesk — How to use
+======================
+
+What this app does
+------------------
+PumpDesk reads petrol subsidy receipt screenshots,
+fills a table with CNIC, vehicle number, amount, token,
+and date, and lets you export that data to Excel.
+
+
+How to start the app (Linux)
+----------------------------
+1. Open the PetrolSubsidyOCR folder.
+2. Double-click "PumpDesk.desktop"
+   OR run the file named "PetrolSubsidyOCR".
+3. Wait a few seconds for the window to open.
+
+Note: Keep this whole folder together. Do not delete
+the "_internal" folder.
+
+
+Quick daily steps
+-----------------
+1. Click "Screenshots" (top right) to open the screenshots folder.
+2. Put your receipt images in that folder
+   (PNG or JPG photos of the subsidy receipt).
+3. Click "Process screenshots" (green button).
+4. Wait until processing finishes. New rows appear in the table.
+5. Check the data. Fix mistakes with Edit if needed.
+6. Click "Export Excel" to make a report.
+7. Click "Exports" (top right) to open the folder with your Excel file.
+
+
+What each button does
+---------------------
+Screenshots
+  Opens the folder where you put receipt images.
+
+Exports
+  Opens the folder where Excel reports are saved.
+
+Process screenshots
+  Reads all images in the Screenshots folder and
+  adds / updates records in the table.
+
+Export Excel
+  Saves the current filtered table to an Excel file.
+
+Search box
+  Type CNIC, vehicle number, or token to find rows.
+
+Date filter (All Dates, Today, etc.)
+  Show only records for a chosen date range.
+  Use Custom Range with Start date and End date.
+
+Select all / Clear
+  Select every row on the page, or clear selection.
+  Click the checkbox on a row to select one record.
+
+Edit
+  Change one selected record (CNIC, vehicle, amount, token).
+  Select only one row, then click Edit, then Save changes.
+
+Delete
+  Remove selected record(s). You will be asked to confirm.
+  This cannot be undone.
+
+Rows (15 / 25 / 50 / 100)
+  How many rows to show on each page.
+
+Previous / Next
+  Move between pages of the table.
+
+
+Tips
+----
+- Clear photos give better OCR results.
+- If a field is wrong, use Edit to fix it.
+- This Linux build works on Linux computers only.
+- Tesseract OCR is already included in this zip.
+  You do NOT need to install it separately.
+
+
+Need help?
+----------
+Ask the person who shared this app with you.

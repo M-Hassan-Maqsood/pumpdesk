@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# PyInstaller build output
+build/
+dist/
+*.zip
+
+# Local app data (do not publish personal records)
+db/*.db
+db/*.db-journal
+exports/*.xlsx
+exports/*.xls
+screenshots/*.png
+screenshots/*.jpg
+screenshots/*.jpeg
+screenshots/*.bmp
+screenshots/edge_cases/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
